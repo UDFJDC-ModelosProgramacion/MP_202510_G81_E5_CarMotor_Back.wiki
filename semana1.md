@@ -4,7 +4,7 @@
 
 ### Marlon Yecid Riveros Guio
 
-![](https://drive.google.com/file/d/10dj_EEuA1NCgGC7ulvbLlRiEPz01oSu3/view?usp=sharing)
+![](https://cdn.discordapp.com/attachments/1350888800825380874/1350902493655076904/image.png?ex=67d86d7d&is=67d71bfd&hm=246bf91ab953f900e44898355706b9a090a020e005fd54d308d7a4c450b73ffc&)
 
 ## MODELOS EN PAREJA:
 
