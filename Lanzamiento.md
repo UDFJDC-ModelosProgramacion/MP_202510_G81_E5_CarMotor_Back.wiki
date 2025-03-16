@@ -1,9 +1,13 @@
-### Nombre del equipo: TonotosCars
+### Nombre del equipo: 
+TonotosCars
 ### Integrantes:
 
 Brayan Steven Sanchez Casilima 20212020092
+
 Brayan Felipe Castro Narvaez 20232020147
+
 Juan Camilo Moreno Galeano 20231020004
+
 Marlon Yecid Riveros Guio 20231020208
 
 ### Reglas del equipo:
