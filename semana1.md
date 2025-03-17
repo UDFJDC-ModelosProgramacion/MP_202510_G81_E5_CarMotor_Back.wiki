@@ -20,6 +20,11 @@ https://media.discordapp.net/attachments/1350888800825380874/1350909693169635400
 ### Brayan Felipe Castro Narvaez - Brayan Steven Sanchez Casilima
 ![Captura de pantalla 2025-03-16 165834](https://github.com/user-attachments/assets/11a8f25c-d404-4f7c-b7dd-92ff694650f8)
 
+
+## MODELO CONSOLIDADO:
+https://media.discordapp.net/attachments/1350888800825380874/1350909693169635400/image.png?ex=67d87431&is=67d722b1&hm=1449025cad54e68925de307134e405f8d32816ccfbbe743c2e5c95925c3a0a90&=&format=webp&quality=lossless
+
+
 # LANZAMIENTO:
 
 ### Documento lanzamiento:
