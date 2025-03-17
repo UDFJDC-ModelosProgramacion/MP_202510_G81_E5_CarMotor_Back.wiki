@@ -30,5 +30,7 @@ https://media.discordapp.net/attachments/1350888800825380874/1350909693169635400
 # LANZAMIENTO:
 
 ### Documento lanzamiento:
-
 https://docs.google.com/document/d/19aWtRrhbqFoZXkIT298DZ0mU97do1R9L5YUE6CB-UJo/edit?usp=sharing
+
+### Documento glosario:
+https://docs.google.com/document/d/1KNX1AGQnxzc55z2MXHeemOJrdtWM_WACWYM1cHuxgx0/edit?usp=sharing
