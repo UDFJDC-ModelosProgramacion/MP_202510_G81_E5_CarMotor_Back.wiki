@@ -9,6 +9,9 @@ https://media.discordapp.net/attachments/1350888800825380874/1350921016733466738
 ### Brayan Felipe Castro Narvaez
 ![Captura de pantalla 2025-03-16 173741](https://github.com/user-attachments/assets/2a83b3dc-2be8-469a-af37-37cb0e1549e1)
 
+### Juan Camilo Moreno Galeano
+![](https://media.discordapp.net/attachments/1350888800825380874/1350898300441854013/image.png?ex=67d86995&is=67d71815&hm=ad75fe2ac41e50aa34a686095327bb58bd6e21a539f67e58c70b95f9cbe6ebba&=&format=webp&quality=lossless)
+
 ## MODELOS EN PAREJA:
 
 ### Marlon Yecid Riveros Guio - Juan Camilo Moreno Galeano
