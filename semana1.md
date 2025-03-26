@@ -4,8 +4,8 @@
 
 ### Marlon Yecid Riveros Guio
 
-https://media.discordapp.net/attachments/1350888800825380874/1350921016733466738/image.png?ex=67d87ebd&is=67d72d3d&hm=6f9f2004f6a1b9a267706be75f68f65338f5774f3b5697cf7167f87110817117&=&format=webp&quality=lossless
-![](https://media.discordapp.net/attachments/1350888800825380874/1350921016733466738/image.png?ex=67d87ebd&is=67d72d3d&hm=6f9f2004f6a1b9a267706be75f68f65338f5774f3b5697cf7167f87110817117&=&format=webp&quality=lossless)
+https://media.discordapp.net/attachments/1350910463998820465/1350910569812721826/image.png?ex=67e45282&is=67e30102&hm=f585a8d07dbf1c1ad6c642a356407f9df3a6590ac98d90e14adca26584cfb672&=&format=webp&quality=lossless&width=1134&height=544
+![](https://media.discordapp.net/attachments/1350910463998820465/1350910569812721826/image.png?ex=67e45282&is=67e30102&hm=f585a8d07dbf1c1ad6c642a356407f9df3a6590ac98d90e14adca26584cfb672&=&format=webp&quality=lossless&width=1134&height=544)
 
 ### Brayan Felipe Castro Narvaez
 ![Captura de pantalla 2025-03-16 173741](https://github.com/user-attachments/assets/2a83b3dc-2be8-469a-af37-37cb0e1549e1)
@@ -16,15 +16,14 @@ https://media.discordapp.net/attachments/1350888800825380874/1350921016733466738
 ## MODELOS EN PAREJA:
 
 ### Marlon Yecid Riveros Guio - Juan Camilo Moreno Galeano
-https://media.discordapp.net/attachments/1350888800825380874/1350909693169635400/image.png?ex=67d87431&is=67d722b1&hm=1449025cad54e68925de307134e405f8d32816ccfbbe743c2e5c95925c3a0a90&=&format=webp&quality=lossless&width=1091&height=523
-![](https://media.discordapp.net/attachments/1350888800825380874/1350909693169635400/image.png?ex=67d87431&is=67d722b1&hm=1449025cad54e68925de307134e405f8d32816ccfbbe743c2e5c95925c3a0a90&=&format=webp&quality=lossless&width=1091&height=523)
+https://media.discordapp.net/attachments/1350910463998820465/1350910569812721826/image.png?ex=67e45282&is=67e30102&hm=f585a8d07dbf1c1ad6c642a356407f9df3a6590ac98d90e14adca26584cfb672&=&format=webp&quality=lossless&width=1134&height=544
 
 ### Brayan Felipe Castro Narvaez - Brayan Steven Sanchez Casilima
 ![Captura de pantalla 2025-03-16 165834](https://github.com/user-attachments/assets/11a8f25c-d404-4f7c-b7dd-92ff694650f8)
 
 
 ## MODELO CONSOLIDADO:
-![](![imagen](https://github.com/user-attachments/assets/bc079586-42ab-4694-af0c-4427379d441c))
+![](https://media.discordapp.net/attachments/1350910463998820465/1350910569812721826/image.png?ex=67e45282&is=67e30102&hm=f585a8d07dbf1c1ad6c642a356407f9df3a6590ac98d90e14adca26584cfb672&=&format=webp&quality=lossless&width=1134&height=544)
 
 
 # DOCUMENTOS:
