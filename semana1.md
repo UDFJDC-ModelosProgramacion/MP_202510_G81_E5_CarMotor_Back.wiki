@@ -4,7 +4,6 @@
 
 ### Marlon Yecid Riveros Guio
 
-https://cdn.discordapp.com/attachments/1350888800825380874/1350902493655076904/image.png?ex=67e44afd&is=67e2f97d&hm=507065f8db7a4d6bc1b7d05033425e8733bbf5360bc8baab8f89eeaeac67448a&
 ![](https://cdn.discordapp.com/attachments/1350888800825380874/1350902493655076904/image.png?ex=67e44afd&is=67e2f97d&hm=507065f8db7a4d6bc1b7d05033425e8733bbf5360bc8baab8f89eeaeac67448a&)
 
 ### Brayan Felipe Castro Narvaez
