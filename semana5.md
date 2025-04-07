@@ -2,9 +2,9 @@
 |--------------------|-----------|
 |Sede|Brayan Castro|
 |Mantenimiento|Brayan Castro|
-|Taller|Marlon Riveros| 
+|Imagen|Camilo Moreno|
 |Vehiculo|Camilo Moreno|
 |Seguro|Camilo Moreno|
 |EntidadBancaria|Marlon Riveros|
-|Imagen|Camilo Moreno|
 |AsesorVehiculo|Marlon Riveros|
+|Taller|Marlon Riveros| 
