@@ -1,5 +1,10 @@
 | Entidad/Asociación |Responsable|
 |--------------------|-----------|
-|               | Cell 2    |
-| Row 2              | Cell 5    |
-| Row 3              | Cell 8    | 
+|Sede               | Cell 2    |
+|Mantenimiento              | Cell 5    |
+|Taller           | Cell 8    | 
+|Vehiculo||
+|Seguro||
+|EntidadBancaria||
+|Imagen||
+|AsesorVehiculo||
