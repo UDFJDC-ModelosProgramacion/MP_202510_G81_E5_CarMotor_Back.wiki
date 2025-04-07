@@ -1,10 +1,10 @@
 | Entidad/Asociación |Responsable|
 |--------------------|-----------|
-|Sede               | Cell 2    |
-|Mantenimiento              | Cell 5    |
-|Taller           | Cell 8    | 
-|Vehiculo||
-|Seguro||
-|EntidadBancaria||
-|Imagen||
-|AsesorVehiculo||
+|Sede|Brayan Castro|
+|Mantenimiento|Brayan Castro|
+|Taller|Marlon Riveros| 
+|Vehiculo|Camilo Moreno|
+|Seguro|Camilo Moreno|
+|EntidadBancaria|Marlon Riveros|
+|Imagen|Camilo Moreno|
+|AsesorVehiculo|Marlon Riveros|
