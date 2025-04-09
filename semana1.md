@@ -22,7 +22,7 @@
 
 
 ## MODELO CONSOLIDADO:
-![](https://media.discordapp.net/attachments/1350910463998820465/1350910569812721826/image.png?ex=67e45282&is=67e30102&hm=f585a8d07dbf1c1ad6c642a356407f9df3a6590ac98d90e14adca26584cfb672&=&format=webp&quality=lossless&width=1134&height=544)
+![](https://media.discordapp.net/attachments/1350910463998820465/1350910569812721826/image.png?ex=67f77042&is=67f61ec2&hm=1b48579333e0ac18bbaf1d13aff21640f55f028e48bba9b943402d28d6aa1c37&=&format=webp&quality=lossless)
 
 
 # DOCUMENTOS:
