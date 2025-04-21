@@ -3,7 +3,8 @@
 |Sede|Brayan Castro|
 |Mantenimiento|Brayan Castro|
 |Imagen|Camilo Moreno|
-|Vehiculo|Camilo Moreno|
+|Vehiculo|•Dos vehiculos no pueden tener la misma placa
+•a|
 |Seguro|Camilo Moreno|
 |EntidadBancaria|Marlon Riveros|
 |AsesorVehiculo|Marlon Riveros|
