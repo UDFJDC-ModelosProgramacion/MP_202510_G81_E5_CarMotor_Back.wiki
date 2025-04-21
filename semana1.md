@@ -4,7 +4,7 @@
 
 ### Marlon Yecid Riveros Guio
 
-![](https://cdn.discordapp.com/attachments/1350888800825380874/1350902493655076904/image.png?ex=67e44afd&is=67e2f97d&hm=507065f8db7a4d6bc1b7d05033425e8733bbf5360bc8baab8f89eeaeac67448a&)
+![](https://media.discordapp.net/attachments/1350888800825380874/1350921016733466738/image.png?ex=68074bfd&is=6805fa7d&hm=4a08feff5f959c1cc8e5ff81c51e71c593a3dbe49b8fa83ef281516139532cb1&=&format=webp&quality=lossless)
 
 ### Brayan Felipe Castro Narvaez
 ![Captura de pantalla 2025-03-16 173741](https://github.com/user-attachments/assets/2a83b3dc-2be8-469a-af37-37cb0e1549e1)
