@@ -6,8 +6,8 @@
       •Tiene horarios de servicio establecidos|
 |Mantenimiento|Brayan Castro|
 |Imagen|Camilo Moreno|
-|Vehiculo|•Dos vehiculos no pueden tener la misma placa \n ii|
-|Seguro|Camilo Moreno|
-|EntidadBancaria|Marlon Riveros|
-|AsesorVehiculo|Marlon Riveros|
-|Taller|Marlon Riveros| 
+|Vehiculo|•Un vehículo debe tener placa única • Un vehículo debe de tener un valor|
+|Seguro|• Debe pertenecer a una sola sede • |
+|EntidadBancaria|• Una entidad bancaria debe tener un solo asesor|
+|AsesorVehiculo|• Dos asesores no pueden tener el mismo numero de contacto • Un asesor debe tener un nombre • Un asesor puede gestionar varios vehículos|
+|Taller|• El taller debe tener una dirección y nombre único • Un taller puede gestionar varios mantenimientos|
