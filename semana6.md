@@ -2,7 +2,7 @@
 |--------------------|-----------|
 |Sede|•Cada sede tiene un nombre y dirección única •La sede puede estar activa o inactiva •Cada sede tiene una capacidad máxima de operación diari •Tiene horarios de servicio establecidos|
 |Mantenimiento|Brayan Castro|
-|Imagen|Camilo Moreno|
+|Imagen|• La url debe ser unica|
 |Vehiculo|•Un vehículo debe tener placa única • Un vehículo debe de tener un valor|
 |Seguro|• Debe pertenecer a una sola sede • |
 |EntidadBancaria|• Una entidad bancaria debe tener un solo asesor|
