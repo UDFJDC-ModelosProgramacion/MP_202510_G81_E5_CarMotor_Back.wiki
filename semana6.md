@@ -1,9 +1,6 @@
 | Entidad/Asociación |Reglas de negocio|
 |--------------------|-----------|
-|Sede|•Cada sede tiene un nombre y dirección única
-      •La sede puede estar activa o inactiva
-      •Cada sede tiene una capacidad máxima de operación diaria
-      •Tiene horarios de servicio establecidos|
+|Sede|•Cada sede tiene un nombre y dirección única •La sede puede estar activa o inactiva •Cada sede tiene una capacidad máxima de operación diari •Tiene horarios de servicio establecidos|
 |Mantenimiento|Brayan Castro|
 |Imagen|Camilo Moreno|
 |Vehiculo|•Un vehículo debe tener placa única • Un vehículo debe de tener un valor|
