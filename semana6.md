@@ -1,7 +1,7 @@
 | Entidad/Asociación |Reglas de negocio|
 |--------------------|-----------|
 |Sede|•Cada sede tiene un nombre y dirección única <br> •La sede puede estar activa o inactiva <br> •Cada sede tiene una capacidad máxima de operación diaria <br> •Tiene horarios de servicio establecidos|
-|Mantenimiento|Brayan Castro|
+|Mantenimiento|•Debe tener un carro registrado <br> •Uno o mas servicios de mantenimiento <br> •Debe tener una sede registrada <br> •Realizado o programado con fecha y hora <br> •Tiene un valor obligatorio|
 |Imagen|• La url debe ser unica|
 |Vehiculo|•Un vehículo debe tener placa única • Un vehículo debe de tener un valor|
 |Seguro|• Debe pertenecer a una sola sede • |
