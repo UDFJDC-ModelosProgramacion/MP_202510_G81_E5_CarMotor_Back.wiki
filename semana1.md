@@ -22,7 +22,9 @@
 
 
 ## MODELO CONSOLIDADO:
-![](https://media.discordapp.net/attachments/1350910463998820465/1350910569812721826/image.png?ex=683809c2&is=6836b842&hm=b16ee3d3745fda328074ee239c579f29d5f2d8e1763de85eefdc8e370f898f16&=&format=webp&quality=lossless&width=1268&height=608)
+![](
+![image](https://github.com/user-attachments/assets/84362a25-e2e1-4e14-b476-6fee69d199d0)
+)
 
 
 # DOCUMENTOS:
