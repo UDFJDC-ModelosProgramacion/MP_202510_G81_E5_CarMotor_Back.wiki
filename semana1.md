@@ -23,7 +23,7 @@
 
 ## MODELO CONSOLIDADO:
 ![](
-![image](https://github.com/user-attachments/assets/84362a25-e2e1-4e14-b476-6fee69d199d0)
+![image](https://github.com/UDFJDC-ModelosProgramacion/MP_202510_G81_E5_CarMotor_Back/blob/main/Images/Captura%20de%20pantalla%202025-06-04%20084205.jpg)
 )
 
 
