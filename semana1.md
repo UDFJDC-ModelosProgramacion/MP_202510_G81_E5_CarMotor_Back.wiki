@@ -4,7 +4,7 @@
 
 ### Marlon Yecid Riveros Guio
 
-![](https://media.discordapp.net/attachments/1350888800825380874/1350921016733466738/image.png?ex=68074bfd&is=6805fa7d&hm=4a08feff5f959c1cc8e5ff81c51e71c593a3dbe49b8fa83ef281516139532cb1&=&format=webp&quality=lossless)
+![](https://github.com/UDFJDC-ModelosProgramacion/MP_202510_G81_E5_CarMotor_Back/blob/main/Images/Captura%20de%20pantalla%202025-06-04%20084822.jpg)
 
 ### Brayan Felipe Castro Narvaez
 ![Captura de pantalla 2025-03-16 173741](https://github.com/user-attachments/assets/2a83b3dc-2be8-469a-af37-37cb0e1549e1)
