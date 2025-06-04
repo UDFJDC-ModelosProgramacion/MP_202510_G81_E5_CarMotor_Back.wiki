@@ -15,7 +15,7 @@
 ## MODELOS EN PAREJA:
 
 ### Marlon Yecid Riveros Guio - Juan Camilo Moreno Galeano
-![](https://media.discordapp.net/attachments/1350910463998820465/1350910569812721826/image.png?ex=68074242&is=6805f0c2&hm=1c19e084dff2efcbffba5d8d59d9da69874b4bb4d64ed3a3064e1bbb74a5c63b&=&format=webp&quality=lossless)
+![](https://github.com/UDFJDC-ModelosProgramacion/MP_202510_G81_E5_CarMotor_Back/blob/main/Images/Captura%20de%20pantalla%202025-06-04%20084205.jpg)
 
 ### Brayan Felipe Castro Narvaez - Brayan Steven Sanchez Casilima
 ![Captura de pantalla 2025-03-16 165834](https://github.com/user-attachments/assets/11a8f25c-d404-4f7c-b7dd-92ff694650f8)
